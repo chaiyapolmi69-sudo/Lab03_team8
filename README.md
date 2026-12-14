@@ -34,7 +34,7 @@ python main.py
 ## ผู้จัดทำ
 
 ### สมาชิก 1
-ยังไม่ระบุ
+69114540062 Chaiyapol Mingkhwan (counter.py)
 
 ### สมาชิก 2
 69114540668 Wichuda Sawutdee (reverser.py)
