@@ -20,7 +20,7 @@ python main.py
 ## โมดูล
 
 ### counter.py (สมาชิก 1)
-ยังไม่ได้เขียน
+ฟังก์ชัน `count_words(text)` นับจำนวนคำในข้อความ เช่น `count_words("hello first year")` ได้ `3` และ `count_words("")` ได้ `0`
 
 ### reverser.py (สมาชิก 2)
 ฟังก์ชัน `reverse_words(text)` กลับลำดับคำในข้อความ โดยยุบช่องว่างซ้ำให้เหลือช่องว่างเดียว เช่น `reverse_words("hello first year")` ได้ `year first hello`, `reverse_words("a b")` ได้ `b a` และข้อความว่างได้ข้อความว่าง
