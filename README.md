@@ -26,7 +26,7 @@ python main.py
 ฟังก์ชัน `reverse_words(text)` กลับลำดับคำในข้อความ โดยยุบช่องว่างซ้ำให้เหลือช่องว่างเดียว เช่น `reverse_words("hello first year")` ได้ `year first hello`, `reverse_words("a b")` ได้ `b a` และข้อความว่างได้ข้อความว่าง
 
 ### cleaner.py (สมาชิก 3)
-ยังไม่ได้เขียน
+ฟังก์ชัน `clean_text(text)` ตัดช่องว่างหัวท้ายและยุบช่องว่างซ้ำให้เหลือช่องเดียว เช่น `clean_text(" hello world ")` ได้ `hello world` และ `clean_text("a  b ")` ได้ `a b`
 
 ### caser.py (สมาชิก 4)
 ฟังก์ชัน `capitalize_words(text)` ทำให้ตัวอักษรแรกของแต่ละคำเป็นตัวพิมพ์ใหญ่ เช่น `capitalize_words("hello first year")` ได้ `Hello First Year` และ `capitalize_words("a  b")` ได้ `A B`
@@ -40,7 +40,7 @@ python main.py
 69114540668 Wichuda Sawutdee (reverser.py)
 
 ### สมาชิก 3
-ยังไม่ระบุ
+69114540152 Thanaphat Saenthaweesuk (cleaner.py)
 
 ### สมาชิก 4
 69114540361 poomrapee43 (caser.py)
